@@ -1,0 +1,9 @@
+# Terraform local state
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Sensitive generated files
+*.pem
+server_info.txt
